@@ -13,5 +13,9 @@ Welcome to the enode wiki!
 ### EventStore
 - 存储聚合根产出的事件的地方，根据事件恢复聚合根的操作叫做EventSourcing
 
+## 隐性约定解读
+### 一个命令只能修改一个聚合根
+为了让同一个聚合根的操作都路由到同一个分区，是一种最大限度的利用内存（In-Memory）的设计
+
 ## 最佳实践
 - [Conference](https://github.com/anruence/conference)
