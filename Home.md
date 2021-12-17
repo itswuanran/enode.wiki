@@ -6,9 +6,9 @@ Welcome to the enode wiki!
 ### 消息
 
 #### 命令消息
-- Command是行为，描述你做了什么
+- Command是想法，描述你想做什么，不是行为
 #### 事件消息
-- Event是由行为引起了聚合根状态变化而产生出了业务语义事件
+- Event是由想法到落地的行为引起了聚合根状态变化而产生出了业务语义事件
 
 ### EventStore
 - 存储聚合根产出的事件的地方，根据事件恢复聚合根的操作叫做EventSourcing
