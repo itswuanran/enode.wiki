@@ -10,3 +10,5 @@
 - enode中会有写入后立马读的场景，HBase是写入一条数据时，为了写入的性能，其实不是立马刷盘的，这样的话在读己之写这种场景就会出现实际已经写入，但没有读到的问题
 
 PS：上面的问题好像也不是特别的大，解决掉也是可以实现的
+HBase的checkAndPut其实也符合我们需要实现的语义，依赖的结构可以好好设计一下
+https://stackoverflow.com/questions/49956923/in-what-case-checkandput-is-useful-when-row-to-be-checked-is-different-from-the
